@@ -89,8 +89,9 @@ Push-Location $here
 try {
     git add latest.json
     git commit -q -m "$($a.name) $version"
-    git push -q
-    if ($LASTEXITCODE -ne 0) { throw "push of latest.json failed" }
+    # push with gh's login (the Windows credential manager may hold another GitHub account)
+    git -c "credential.https://github.com.helper=" -c "credential.https://github.com.helper=!gh auth git-credential" push -q
+    if ($LASTEXITCODE -ne 0) { throw "push of latest.json failed (release $tag exists: fix, then push latest.json by hand)" }
 } finally {
     Pop-Location
 }
