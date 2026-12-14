@@ -7,6 +7,14 @@
                                         "size":  27476314,
                                         "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
                                         "date":  "2026-12-14"
-                                    }
+                                    },
+                 "vulcan-instruct":  {
+                                         "version":  "0.1.0",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.1.0/VulcanInstruct-Setup-0.1.0.exe",
+                                         "sha256":  "e992ad27a651f076e4189596eee5fd30c24863c1407a32f683cf3d6c94d7962a",
+                                         "size":  110092600,
+                                         "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
+                                         "date":  "2026-12-14"
+                                     }
              }
 }
