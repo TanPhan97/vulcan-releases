@@ -23,6 +23,14 @@
                                        "size":  183786682,
                                        "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
                                        "date":  "2026-12-14"
-                                   }
+                                   },
+                 "vulcan-plastic":  {
+                                        "version":  "0.1.0",
+                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.1.0/VulcanPlastic-Setup-0.1.0.exe",
+                                        "sha256":  "01f3b9e8de42fc1d7d040631a84d1e6006849cab4aea126d5e679c2abc68dd0f",
+                                        "size":  189271410,
+                                        "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
+                                        "date":  "2026-12-14"
+                                    }
              }
 }
