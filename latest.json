@@ -15,6 +15,14 @@
                                          "size":  110092600,
                                          "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
                                          "date":  "2026-12-14"
-                                     }
+                                     },
+                 "vulcan-studio":  {
+                                       "version":  "0.1.0",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.1.0/VulcanStudio-Setup-0.1.0.exe",
+                                       "sha256":  "ec7a4cf3f0ea81fcc69a0a8842ed4219feb0a9f449d49ed1d5e72c8fec08ac6d",
+                                       "size":  183786682,
+                                       "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
+                                       "date":  "2026-12-14"
+                                   }
              }
 }
