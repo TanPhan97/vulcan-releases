@@ -31,6 +31,14 @@
                                         "size":  189271410,
                                         "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
                                         "date":  "2026-12-14"
-                                    }
+                                    },
+                 "vulcan-fea":  {
+                                    "version":  "0.1.0",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.1.0/VulcanFEA-Setup-0.1.0.exe",
+                                    "sha256":  "831ccc3d7e77de95c0f79560cb91c9da79d20affdbadafdf3cbedefc636a620b",
+                                    "size":  236307713,
+                                    "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
+                                    "date":  "2026-12-14"
+                                }
              }
 }
