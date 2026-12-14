@@ -24,14 +24,6 @@
                                        "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
                                        "date":  "2026-12-14"
                                    },
-                 "vulcan-fea":  {
-                                    "version":  "0.1.0",
-                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.1.0/VulcanFEA-Setup-0.1.0.exe",
-                                    "sha256":  "831ccc3d7e77de95c0f79560cb91c9da79d20affdbadafdf3cbedefc636a620b",
-                                    "size":  236307713,
-                                    "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
-                                    "date":  "2026-12-14"
-                                },
                  "vulcan-plastic":  {
                                         "version":  "0.1.1",
                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.1.1/VulcanPlastic-Setup-0.1.1.exe",
@@ -39,6 +31,14 @@
                                         "size":  189225752,
                                         "notes":  "Logo moi dong bo bo phan mem Vulcan (kinh lup + mat cat chi tiet nhua co draft).",
                                         "date":  "2026-12-14"
-                                    }
+                                    },
+                 "vulcan-fea":  {
+                                    "version":  "0.1.1",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.1.1/VulcanFEA-Setup-0.1.1.exe",
+                                    "sha256":  "60f9738ccfe9356296e5c0498905a70c398b89db6dfa2e295051097784394200",
+                                    "size":  236198863,
+                                    "notes":  "Logo moi dong bo bo phan mem Vulcan (gia chu L chia luoi phan tu + luc tac dung).",
+                                    "date":  "2026-12-14"
+                                }
              }
 }
