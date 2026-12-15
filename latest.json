@@ -8,14 +8,6 @@
                                         "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
                                         "date":  "2026-12-14"
                                     },
-                 "vulcan-instruct":  {
-                                         "version":  "0.1.0",
-                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.1.0/VulcanInstruct-Setup-0.1.0.exe",
-                                         "sha256":  "e992ad27a651f076e4189596eee5fd30c24863c1407a32f683cf3d6c94d7962a",
-                                         "size":  110092600,
-                                         "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
-                                         "date":  "2026-12-14"
-                                     },
                  "vulcan-studio":  {
                                        "version":  "0.1.0",
                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.1.0/VulcanStudio-Setup-0.1.0.exe",
@@ -39,6 +31,14 @@
                                     "size":  236198863,
                                     "notes":  "Logo moi dong bo bo phan mem Vulcan (gia chu L chia luoi phan tu + luc tac dung).",
                                     "date":  "2026-12-14"
-                                }
+                                },
+                 "vulcan-instruct":  {
+                                         "version":  "0.2.0",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.2.0/VulcanInstruct-Setup-0.2.0.exe",
+                                         "sha256":  "4c406fffe8507f22177b34c0a5405a637cf5a3ad4dbf64352b18598779a6441a",
+                                         "size":  110115502,
+                                         "notes":  "Chon vi tri luu project bang hop thoai Windows (Ctrl+S lan dau, Luu vao thu muc khac, Mo tu thu muc); xuat anh step PNG/JPEG/WebP/SVG voi do phan giai, chat luong, chu thich, theo step/process/project.",
+                                         "date":  "2026-12-15"
+                                     }
              }
 }
