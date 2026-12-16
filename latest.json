@@ -33,12 +33,12 @@
                                     "date":  "2026-12-14"
                                 },
                  "vulcan-instruct":  {
-                                         "version":  "0.2.1",
-                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.2.1/VulcanInstruct-Setup-0.2.1.exe",
-                                         "sha256":  "a611ed7ec1ccd7cc5aee6df5d97c7f1bd8d4697577f20e197d6736830dbb67ea",
-                                         "size":  110104063,
-                                         "notes":  "Cay Assembly: nut mat an/hien nhanh tung dong; bang to mau mo rong 12 sac do x 5 muc sang + thang xam.",
-                                         "date":  "2026-12-15"
+                                         "version":  "0.2.2",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.2.2/VulcanInstruct-Setup-0.2.2.exe",
+                                         "sha256":  "6c9fd21224cfc2d93c15ecc12499a028e336685b6dfdc478dad49059720b5885",
+                                         "size":  110121830,
+                                         "notes":  "Nhieu project cung luc (tab) + them STEP bo sung vao project; template xuat WI: A4/A5 ngang/doc trang (moi step 1 trang).",
+                                         "date":  "2026-12-16"
                                      }
              }
 }
