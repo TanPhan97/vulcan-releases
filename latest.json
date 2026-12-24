@@ -39,6 +39,14 @@
                                          "size":  110183162,
                                          "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua project (doi duoc thu muc backup trong Cai dat, File \u003e Restore from backup); doc STEP o tien trinh rieng: khong treo cua so, huy duoc giua chung; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
                                          "date":  "2026-12-24"
-                                     }
+                                     },
+                 "vulcan-promap":  {
+                                       "version":  "0.3.0",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.3.0/VulcanPromap-Setup-0.3.0.exe",
+                                       "sha256":  "0afc7ff441e506b7c4af3a297a016aad08f2152d3601a423f01456e6c72bc7f3",
+                                       "size":  102559243,
+                                       "notes":  "Ban phat hanh dau tien: lap cau truc san pham / cay BOM tu STEP hoac SolidWorks, xuat BOM XLSX/PDF va STEP; tu dong luu ban khoi phuc va cac phien ban cu cua file .vpm. Ban nay chua tu cap nhat.",
+                                       "date":  "2026-12-24"
+                                   }
              }
 }
