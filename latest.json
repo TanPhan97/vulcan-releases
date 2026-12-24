@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-studio":  {
-                                       "version":  "0.1.0",
-                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.1.0/VulcanStudio-Setup-0.1.0.exe",
-                                       "sha256":  "ec7a4cf3f0ea81fcc69a0a8842ed4219feb0a9f449d49ed1d5e72c8fec08ac6d",
-                                       "size":  183786682,
-                                       "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
-                                       "date":  "2026-12-14"
-                                   },
                  "vulcan-plastic":  {
                                         "version":  "0.1.1",
                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.1.1/VulcanPlastic-Setup-0.1.1.exe",
@@ -39,6 +31,14 @@
                                         "size":  27535381,
                                         "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vdi (doi duoc thu muc backup trong Cai dat); hoi truoc khi dong neu chua luu; tu nap lai trang khi WebView2 loi; bo sung ban dich, sua bo cuc.",
                                         "date":  "2026-12-24"
-                                    }
+                                    },
+                 "vulcan-studio":  {
+                                       "version":  "0.2.0",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.2.0/VulcanStudio-Setup-0.2.0.exe",
+                                       "sha256":  "f62347af76b71ecd45e01a3ee1ff38b7adfe051a02f952092c60c6784727af1c",
+                                       "size":  183869415,
+                                       "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vst (doi duoc thu muc backup trong Settings, File \u003e Restore from backup); doc STEP o tien trinh rieng nen khong treo cua so; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
+                                       "date":  "2026-12-24"
+                                   }
              }
 }
