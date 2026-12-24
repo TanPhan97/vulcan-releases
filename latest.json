@@ -47,6 +47,14 @@
                                        "size":  102559243,
                                        "notes":  "Ban phat hanh dau tien: lap cau truc san pham / cay BOM tu STEP hoac SolidWorks, xuat BOM XLSX/PDF va STEP; tu dong luu ban khoi phuc va cac phien ban cu cua file .vpm. Ban nay chua tu cap nhat.",
                                        "date":  "2026-12-24"
-                                   }
+                                   },
+                 "vulcan-cad":  {
+                                    "version":  "0.22.3",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.22.3/VulcanCad-Setup-0.22.3.exe",
+                                    "sha256":  "e8a10982936c38c1779c6db81279541893c088ad0ea1b806e7e990d6a81e5683",
+                                    "size":  45507712,
+                                    "notes":  "Ban phat hanh dau tien: CAD 2D/3D kieu AutoCAD, doc/ghi DWG va DXF, chi tiet tieu chuan, khung ten. Phat trien tu CADCraft (MIT/Apache-2.0). Ban nay chua tu cap nhat.",
+                                    "date":  "2026-12-24"
+                                }
              }
 }
