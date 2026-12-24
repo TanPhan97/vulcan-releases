@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-plastic":  {
-                                        "version":  "0.1.1",
-                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.1.1/VulcanPlastic-Setup-0.1.1.exe",
-                                        "sha256":  "2628778bf18dc24503cd2ff69c503204e87c08761441483f67e745446e9c5c20",
-                                        "size":  189225752,
-                                        "notes":  "Logo moi dong bo bo phan mem Vulcan (kinh lup + mat cat chi tiet nhua co draft).",
-                                        "date":  "2026-12-14"
-                                    },
                  "vulcan-fea":  {
                                     "version":  "0.1.1",
                                     "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.1.1/VulcanFEA-Setup-0.1.1.exe",
@@ -39,6 +31,14 @@
                                        "size":  183869415,
                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vst (doi duoc thu muc backup trong Settings, File \u003e Restore from backup); doc STEP o tien trinh rieng nen khong treo cua so; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
                                        "date":  "2026-12-24"
-                                   }
+                                   },
+                 "vulcan-plastic":  {
+                                        "version":  "0.2.0",
+                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.2.0/VulcanPlastic-Setup-0.2.0.exe",
+                                        "sha256":  "32c1dbdf828ed1061508245242dca2e5cf63946218c1b077b8834555da44808b",
+                                        "size":  189307645,
+                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vp (doi duoc thu muc backup trong Cai dat, File \u003e Khoi phuc tu ban sao luu); hoi truoc khi mat phan chua luu; ghi file an toan hon; dong bo giao dien.",
+                                        "date":  "2026-12-24"
+                                    }
              }
 }
