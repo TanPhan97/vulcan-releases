@@ -10,6 +10,8 @@ Trang phát hành các phần mềm nội bộ của bộ phận R&D Vulcan Augm
 | **Vulcan Plastic** | Rà soát DFM chi tiết nhựa (độ dày thành, góc thoát khuôn, undercut, so sánh revision) | — |
 | **Vulcan Studio** | Render ảnh/video sản phẩm từ STEP/SolidWorks | WebView2, [Blender 5.x](https://www.blender.org/download/) |
 | **Vulcan Diagram** | Vẽ sơ đồ quy trình, xuất lệnh chuẩn cho AI | WebView2 |
+| **Vulcan Promap** | Lập cấu trúc sản phẩm / cây BOM từ STEP hoặc SolidWorks, xuất BOM XLSX/PDF và STEP | WebView2 |
+| **Vulcan Cad** | Vẽ CAD 2D/3D kiểu AutoCAD, đọc/ghi DWG và DXF ([ghi công và giấy phép](#vulcan-cad)) | — |
 
 Yêu cầu chung: Windows 10/11 64-bit. WebView2 có sẵn trên Windows 11 (Windows 10 tải
 [tại đây](https://developer.microsoft.com/microsoft-edge/webview2/) nếu bộ cài báo thiếu).
@@ -27,6 +29,8 @@ Gỡ cài đặt: **Settings → Apps → Installed apps**. Dự án và cài đ
 Phần mềm tự kiểm tra bản mới mỗi lần mở (cần Internet). Khi có bản mới, phần mềm tải về nền,
 kiểm tra toàn vẹn (sha256) rồi hỏi **"Cài bản mới khi bạn đóng phần mềm?"**. Chọn **Yes**: khi bạn
 đóng phần mềm, bộ cài tự chạy và cài đè lên bản cũ. Chọn **No**: lần mở sau sẽ hỏi lại.
+
+**Vulcan Promap** và **Vulcan Cad** chưa tự cập nhật: đóng phần mềm, tải bộ cài mới rồi cài đè lên.
 
 Tắt kiểm tra cập nhật: đặt biến môi trường `VULCAN_NO_UPDATE=1`.
 
@@ -46,15 +50,20 @@ Vulcan Instruct, Plastic và Studio có MCP server chạy thẳng từ bản đ�
 }
 ```
 
+## Vulcan Cad
+
+Vulcan Cad phát triển từ [CADCraft](https://github.com/storytold/cadcraft) (giấy phép MIT hoặc Apache-2.0). Giấy phép và
+phần ghi công đi kèm trong thư mục cài đặt: `LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE`, `ATTRIBUTION.md`, `licenses\`.
+
 ## Dành cho người phát hành
 
 `latest.json` là danh sách bản mới nhất mà phần mềm đã cài đọc khi khởi động. Không sửa tay. Phát hành
 bằng script (cần `gh` đã đăng nhập, Inno Setup 6, môi trường build của từng dự án):
 
 ```powershell
-# 1. Tăng version trong dự án (pyproject.toml + __init__.py), commit, push
-# 2. Build + đưa bộ cài lên Releases + cập nhật latest.json + gắn tag v<version> cho repo nguồn
+# 1. Tăng version trong dự án (pyproject.toml + __init__.py; Cad: Cargo.toml + Cargo.lock), commit, push
+# 2. Build + đưa bộ cài lên Releases + cập nhật latest.json + gắn tag v<version> (Cad: vulcan-v<version>) cho repo nguồn
 powershell -ExecutionPolicy Bypass -File publish.ps1 -App studio -Notes "Thêm vật liệu mới, sửa lỗi render"
 ```
 
-`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`. `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
+`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust). `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.

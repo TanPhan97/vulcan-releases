@@ -1,12 +1,12 @@
 # Publish one Vulcan app: build -> installer -> GitHub release asset -> latest.json -> source tag.
 #   powershell -ExecutionPolicy Bypass -File publish.ps1 -App studio -Notes "What changed" [-SkipBuild] [-AllowDirty]
 #
-# Before: bump the version in the app (pyproject.toml + __init__.py), commit and push it.
+# Before: bump the version in the app (pyproject.toml + __init__.py; Cad: Cargo.toml + Cargo.lock), commit and push it.
 # Installed copies read latest.json at start, download the new installer (sha256 checked)
-# and offer to install it when the app closes (<package>/updater.py in each app).
-# Needs: gh (logged in), git, the app's build tools (uv / .venv), Inno Setup 6.
+# and offer to install it when the app closes (<package>/updater.py in each app; Promap and Cad have none yet).
+# Needs: gh (logged in), git, the app's build tools (uv / .venv; Cad: Rust), Inno Setup 6.
 param(
-    [Parameter(Mandatory = $true)][ValidateSet("fea", "instruct", "plastic", "studio", "diagram")][string]$App,
+    [Parameter(Mandatory = $true)][ValidateSet("fea", "instruct", "plastic", "studio", "diagram", "promap", "cad")][string]$App,
     [string]$Notes = "",
     [switch]$SkipBuild,
     [switch]$AllowDirty
@@ -32,7 +32,16 @@ $apps = @{
     diagram  = @{ id = "vulcan-diagram";  name = "Vulcan Diagram";  dir = "Vulcan-Diagram";  prefix = "VulcanDiagram"
                   build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }
                   ver = { uv run python -c "import vulcan_diagram; print(vulcan_diagram.__version__)" } }
+    promap   = @{ id = "vulcan-promap";   name = "Vulcan Promap";   dir = "Vulcan-Promap";   prefix = "VulcanPromap"
+                  build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }
+                  ver = { uv run python -c "import vulcan_promap; print(vulcan_promap.__version__)" } }
+    # source tags of Cad start with "vulcan-": plain v* tags belong to its upstream (CADCraft)
+    cad      = @{ id = "vulcan-cad";      name = "Vulcan Cad";      dir = "Vulcan-Cad";      prefix = "VulcanCad"; tag = "vulcan-v"
+                  build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\windows\vulcan-installer.ps1 }
+                  ver = { [regex]::Match((Get-Content Cargo.toml -Raw), '(?ms)^\[workspace\.package\].*?^version\s*=\s*"([^"]+)"').Groups[1].Value } }
 }
+# gh's login for git (the Windows credential manager may hold another GitHub account)
+$ghLogin = @("-c", "credential.https://github.com.helper=", "-c", "credential.https://github.com.helper=!gh auth git-credential")
 function ConvertTo-Ver([string]$s) {
     $p = @($s -split '\.') + @("0", "0", "0")
     [version](($p[0..2] | ForEach-Object { [int]$_ }) -join '.')
@@ -89,15 +98,20 @@ Push-Location $here
 try {
     git add latest.json
     git commit -q -m "$($a.name) $version"
-    # push with gh's login (the Windows credential manager may hold another GitHub account)
-    git -c "credential.https://github.com.helper=" -c "credential.https://github.com.helper=!gh auth git-credential" push -q
+    git @ghLogin push -q
     if ($LASTEXITCODE -ne 0) { throw "push of latest.json failed (release $tag exists: fix, then push latest.json by hand)" }
 } finally {
     Pop-Location
 }
 
 # 3. tag the source repo at the released commit
-git -C $src tag -a "v$version" -m "$($a.name) $version" 2>$null
-if ($LASTEXITCODE -eq 0) { git -C $src push -q origin "v$version" } else { Write-Warning "tag v$version already exists in $($a.dir)" }
+$srcTag = "$(if ($a.tag) { $a.tag } else { "v" })$version"
+if (git -C $src tag -l $srcTag) {
+    Write-Warning "tag $srcTag already exists in $($a.dir)"
+} else {
+    git -C $src tag -a $srcTag -m "$($a.name) $version"
+    git @ghLogin -C $src push -q origin $srcTag
+    if ($LASTEXITCODE -ne 0) { Write-Warning "push of tag $srcTag failed in $($a.dir)" }
+}
 
 Write-Host "[publish] done: $url" -ForegroundColor Green
