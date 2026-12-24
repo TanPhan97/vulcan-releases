@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-fea":  {
-                                    "version":  "0.1.1",
-                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.1.1/VulcanFEA-Setup-0.1.1.exe",
-                                    "sha256":  "60f9738ccfe9356296e5c0498905a70c398b89db6dfa2e295051097784394200",
-                                    "size":  236198863,
-                                    "notes":  "Logo moi dong bo bo phan mem Vulcan (gia chu L chia luoi phan tu + luc tac dung).",
-                                    "date":  "2026-12-14"
-                                },
                  "vulcan-instruct":  {
                                          "version":  "0.2.2",
                                          "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.2.2/VulcanInstruct-Setup-0.2.2.exe",
@@ -39,6 +31,14 @@
                                         "size":  189307645,
                                         "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vp (doi duoc thu muc backup trong Cai dat, File \u003e Khoi phuc tu ban sao luu); hoi truoc khi mat phan chua luu; ghi file an toan hon; dong bo giao dien.",
                                         "date":  "2026-12-24"
-                                    }
+                                    },
+                 "vulcan-fea":  {
+                                    "version":  "0.2.0",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.2.0/VulcanFEA-Setup-0.2.0.exe",
+                                    "sha256":  "8097609b0f947a0e35b44ec40a763b2f4c9fd2294af519c6702b52f65c15664c",
+                                    "size":  236526619,
+                                    "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vfea (doi duoc thu muc backup trong Cai dat, File \u003e Khoi phuc tu ban sao luu); hoi truoc khi mat phan chua luu; ghi file an toan hon; dong bo giao dien.",
+                                    "date":  "2026-12-24"
+                                }
              }
 }
