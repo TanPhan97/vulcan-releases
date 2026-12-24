@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-instruct":  {
-                                         "version":  "0.2.2",
-                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.2.2/VulcanInstruct-Setup-0.2.2.exe",
-                                         "sha256":  "6c9fd21224cfc2d93c15ecc12499a028e336685b6dfdc478dad49059720b5885",
-                                         "size":  110121830,
-                                         "notes":  "Nhieu project cung luc (tab) + them STEP bo sung vao project; template xuat WI: A4/A5 ngang/doc trang (moi step 1 trang).",
-                                         "date":  "2026-12-16"
-                                     },
                  "vulcan-diagram":  {
                                         "version":  "1.1.0",
                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/diagram-v1.1.0/VulcanDiagram-Setup-1.1.0.exe",
@@ -39,6 +31,14 @@
                                     "size":  236526619,
                                     "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vfea (doi duoc thu muc backup trong Cai dat, File \u003e Khoi phuc tu ban sao luu); hoi truoc khi mat phan chua luu; ghi file an toan hon; dong bo giao dien.",
                                     "date":  "2026-12-24"
-                                }
+                                },
+                 "vulcan-instruct":  {
+                                         "version":  "0.3.0",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.3.0/VulcanInstruct-Setup-0.3.0.exe",
+                                         "sha256":  "feed12ba7c16ded60ce73417baa9bd6d3937595d729be48fcf1dd4d3ae55b0b3",
+                                         "size":  110183162,
+                                         "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua project (doi duoc thu muc backup trong Cai dat, File \u003e Restore from backup); doc STEP o tien trinh rieng: khong treo cua so, huy duoc giua chung; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
+                                         "date":  "2026-12-24"
+                                     }
              }
 }
