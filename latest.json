@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-diagram":  {
-                                        "version":  "1.0.0",
-                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/diagram-v1.0.0/VulcanDiagram-Setup-1.0.0.exe",
-                                        "sha256":  "6be68f553b5e6937eb149af662ceb53926e4e682e02e1785060340119f3e9122",
-                                        "size":  27476314,
-                                        "notes":  "Ban phat hanh dau tien qua kenh vulcan-releases (bo cai + tu cap nhat).",
-                                        "date":  "2026-12-14"
-                                    },
                  "vulcan-studio":  {
                                        "version":  "0.1.0",
                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.1.0/VulcanStudio-Setup-0.1.0.exe",
@@ -39,6 +31,14 @@
                                          "size":  110121830,
                                          "notes":  "Nhieu project cung luc (tab) + them STEP bo sung vao project; template xuat WI: A4/A5 ngang/doc trang (moi step 1 trang).",
                                          "date":  "2026-12-16"
-                                     }
+                                     },
+                 "vulcan-diagram":  {
+                                        "version":  "1.1.0",
+                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/diagram-v1.1.0/VulcanDiagram-Setup-1.1.0.exe",
+                                        "sha256":  "8deaa2c34b422e3d332936014f782e3951e1524f128a8123b9c8889d4ffa3d6b",
+                                        "size":  27535381,
+                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vdi (doi duoc thu muc backup trong Cai dat); hoi truoc khi dong neu chua luu; tu nap lai trang khi WebView2 loi; bo sung ban dich, sua bo cuc.",
+                                        "date":  "2026-12-24"
+                                    }
              }
 }
