@@ -16,14 +16,6 @@
                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vst (doi duoc thu muc backup trong Settings, File \u003e Restore from backup); doc STEP o tien trinh rieng nen khong treo cua so; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
                                        "date":  "2026-12-24"
                                    },
-                 "vulcan-fea":  {
-                                    "version":  "0.2.0",
-                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.2.0/VulcanFEA-Setup-0.2.0.exe",
-                                    "sha256":  "8097609b0f947a0e35b44ec40a763b2f4c9fd2294af519c6702b52f65c15664c",
-                                    "size":  236526619,
-                                    "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vfea (doi duoc thu muc backup trong Cai dat, File \u003e Khoi phuc tu ban sao luu); hoi truoc khi mat phan chua luu; ghi file an toan hon; dong bo giao dien.",
-                                    "date":  "2026-12-24"
-                                },
                  "vulcan-instruct":  {
                                          "version":  "0.3.0",
                                          "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.3.0/VulcanInstruct-Setup-0.3.0.exe",
@@ -55,6 +47,14 @@
                                         "size":  188269272,
                                         "notes":  "Sua loi cua so: luon mo o trang thai phong to (maximize), nut phong to/thu nho dung ngay lan bam dau, nho kich thuoc va man hinh dung lan truoc. Mo nhanh hon: lan dau sau khi cai khoang 7 giay con 4 giay, cac lan sau khoang 2 giay con 1,5 giay.",
                                         "date":  "2026-12-25"
-                                    }
+                                    },
+                 "vulcan-fea":  {
+                                    "version":  "0.2.1",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.2.1/VulcanFEA-Setup-0.2.1.exe",
+                                    "sha256":  "9e28bad8ca45c4caeb14166c1dace0d3825a5da493b05d31b91d67978ba0cbed",
+                                    "size":  235443155,
+                                    "notes":  "Sua loi cua so: luon mo o trang thai phong to (maximize), nut phong to/thu nho dung ngay lan bam dau, nho kich thuoc va man hinh dung lan truoc. Mo nhanh hon: lan dau sau khi cai khoang 5 giay con 3 giay, cac lan sau khoang 1,9 giay con 1,3 giay.",
+                                    "date":  "2026-12-25"
+                                }
              }
 }
