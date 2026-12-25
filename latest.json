@@ -16,14 +16,6 @@
                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vst (doi duoc thu muc backup trong Settings, File \u003e Restore from backup); doc STEP o tien trinh rieng nen khong treo cua so; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
                                        "date":  "2026-12-24"
                                    },
-                 "vulcan-plastic":  {
-                                        "version":  "0.2.0",
-                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.2.0/VulcanPlastic-Setup-0.2.0.exe",
-                                        "sha256":  "32c1dbdf828ed1061508245242dca2e5cf63946218c1b077b8834555da44808b",
-                                        "size":  189307645,
-                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vp (doi duoc thu muc backup trong Cai dat, File \u003e Khoi phuc tu ban sao luu); hoi truoc khi mat phan chua luu; ghi file an toan hon; dong bo giao dien.",
-                                        "date":  "2026-12-24"
-                                    },
                  "vulcan-fea":  {
                                     "version":  "0.2.0",
                                     "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/fea-v0.2.0/VulcanFEA-Setup-0.2.0.exe",
@@ -55,6 +47,14 @@
                                     "size":  45507712,
                                     "notes":  "Ban phat hanh dau tien: CAD 2D/3D kieu AutoCAD, doc/ghi DWG va DXF, chi tiet tieu chuan, khung ten. Phat trien tu CADCraft (MIT/Apache-2.0). Ban nay chua tu cap nhat.",
                                     "date":  "2026-12-24"
-                                }
+                                },
+                 "vulcan-plastic":  {
+                                        "version":  "0.2.1",
+                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.2.1/VulcanPlastic-Setup-0.2.1.exe",
+                                        "sha256":  "892cb990efd266a2abe140ee388bb65f20791ae97b7efb05d03aca89e2df9e6f",
+                                        "size":  188269272,
+                                        "notes":  "Sua loi cua so: luon mo o trang thai phong to (maximize), nut phong to/thu nho dung ngay lan bam dau, nho kich thuoc va man hinh dung lan truoc. Mo nhanh hon: lan dau sau khi cai khoang 7 giay con 4 giay, cac lan sau khoang 2 giay con 1,5 giay.",
+                                        "date":  "2026-12-25"
+                                    }
              }
 }
