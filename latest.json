@@ -55,6 +55,14 @@
                                     "size":  235443155,
                                     "notes":  "Sua loi cua so: luon mo o trang thai phong to (maximize), nut phong to/thu nho dung ngay lan bam dau, nho kich thuoc va man hinh dung lan truoc. Mo nhanh hon: lan dau sau khi cai khoang 5 giay con 3 giay, cac lan sau khoang 1,9 giay con 1,3 giay.",
                                     "date":  "2026-12-25"
-                                }
+                                },
+                 "vulcan-gear":  {
+                                     "version":  "0.9.0",
+                                     "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/gear-v0.9.0/VulcanGear-Setup-0.9.0.exe",
+                                     "sha256":  "db558ad247bc93cab323d9d592c23f4d4e1d75ac0dafb3bf32502e77144fa28b",
+                                     "size":  49792543,
+                                     "notes":  "Ban phat hanh dau tien: thiet ke banh rang tru, vanh rang, thanh rang, hanh tinh, truc vit, banh rang con, puli dai rang, dia xich, then hoa; xem 3D, kiem ben, ban ve DXF/DWG, bang thong so, thuyet minh Word, so tay thiet ke; dung part va assembly trong SOLIDWORKS 2026 tro len; xuat video MP4/GIF; kiem tra banh da gia cong tu so do. Ket qua kiem ben can nguoi co chuyen mon kiem lai truoc khi che tao chi tiet chiu luc.",
+                                     "date":  "2026-12-27"
+                                 }
              }
 }
