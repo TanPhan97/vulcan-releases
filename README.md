@@ -12,6 +12,7 @@ Trang phát hành các phần mềm nội bộ của bộ phận R&D Vulcan Augm
 | **Vulcan Diagram** | Vẽ sơ đồ quy trình, xuất lệnh chuẩn cho AI | WebView2 |
 | **Vulcan Promap** | Lập cấu trúc sản phẩm / cây BOM từ STEP hoặc SolidWorks, xuất BOM XLSX/PDF và STEP | WebView2 |
 | **Vulcan Cad** | Vẽ CAD 2D/3D kiểu AutoCAD, đọc/ghi DWG và DXF ([ghi công và giấy phép](#vulcan-cad)) | — |
+| **Vulcan Gear** | Thiết kế bánh răng, puli đai răng, đĩa xích, then hoa: xem 3D, kiểm bền, bản vẽ, thuyết minh Word, dựng part/assembly trong SOLIDWORKS | WebView2; SOLIDWORKS 2026 trở lên nếu muốn dựng mô hình hoặc xuất DWG/STEP |
 
 Yêu cầu chung: Windows 10/11 64-bit. WebView2 có sẵn trên Windows 11 (Windows 10 tải
 [tại đây](https://developer.microsoft.com/microsoft-edge/webview2/) nếu bộ cài báo thiếu).
@@ -36,7 +37,7 @@ Tắt kiểm tra cập nhật: đặt biến môi trường `VULCAN_NO_UPDATE=1`
 
 ## Dùng với Claude (MCP)
 
-Vulcan Instruct, Plastic và Studio có MCP server chạy thẳng từ bản đã cài. Thêm vào
+Vulcan Instruct, Plastic, Studio và Gear có MCP server chạy thẳng từ bản đã cài. Thêm vào
 `claude_desktop_config.json` (đổi đường dẫn theo nơi cài, mặc định `%LOCALAPPDATA%\Programs\<tên phần mềm>`):
 
 ```json
@@ -66,4 +67,4 @@ bằng script (cần `gh` đã đăng nhập, Inno Setup 6, môi trường build
 powershell -ExecutionPolicy Bypass -File publish.ps1 -App studio -Notes "Thêm vật liệu mới, sửa lỗi render"
 ```
 
-`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust). `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
+`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`. `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
