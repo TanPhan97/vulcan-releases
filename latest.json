@@ -24,14 +24,6 @@
                                          "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua project (doi duoc thu muc backup trong Cai dat, File \u003e Restore from backup); doc STEP o tien trinh rieng: khong treo cua so, huy duoc giua chung; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
                                          "date":  "2026-12-24"
                                      },
-                 "vulcan-promap":  {
-                                       "version":  "0.3.0",
-                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.3.0/VulcanPromap-Setup-0.3.0.exe",
-                                       "sha256":  "0afc7ff441e506b7c4af3a297a016aad08f2152d3601a423f01456e6c72bc7f3",
-                                       "size":  102559243,
-                                       "notes":  "Ban phat hanh dau tien: lap cau truc san pham / cay BOM tu STEP hoac SolidWorks, xuat BOM XLSX/PDF va STEP; tu dong luu ban khoi phuc va cac phien ban cu cua file .vpm. Ban nay chua tu cap nhat.",
-                                       "date":  "2026-12-24"
-                                   },
                  "vulcan-cad":  {
                                     "version":  "0.22.3",
                                     "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.22.3/VulcanCad-Setup-0.22.3.exe",
@@ -63,6 +55,14 @@
                                      "size":  49792543,
                                      "notes":  "Ban phat hanh dau tien: thiet ke banh rang tru, vanh rang, thanh rang, hanh tinh, truc vit, banh rang con, puli dai rang, dia xich, then hoa; xem 3D, kiem ben, ban ve DXF/DWG, bang thong so, thuyet minh Word, so tay thiet ke; dung part va assembly trong SOLIDWORKS 2026 tro len; xuat video MP4/GIF; kiem tra banh da gia cong tu so do. Ket qua kiem ben can nguoi co chuyen mon kiem lai truoc khi che tao chi tiet chiu luc.",
                                      "date":  "2026-12-27"
-                                 }
+                                 },
+                 "vulcan-promap":  {
+                                       "version":  "0.4.0",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.4.0/VulcanPromap-Setup-0.4.0.exe",
+                                       "sha256":  "156f4c4aaaf76672fe7f2f2f78ead4afd0f58f6f1a1982bc656e3631b956b589",
+                                       "size":  108393547,
+                                       "notes":  "Them MCP server cho Claude va cac tro ly AI: tao cau truc san pham tu danh sach, STEP hoac SolidWorks, tim va sua cay BOM, xuat BOM XLSX/PDF va STEP ngay tu cua so chat. Chay bang vulcan-promap-cli.exe mcp, xem README. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
+                                       "date":  "2026-12-27"
+                                   }
              }
 }
