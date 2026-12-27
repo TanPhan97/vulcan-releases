@@ -37,7 +37,7 @@ Tắt kiểm tra cập nhật: đặt biến môi trường `VULCAN_NO_UPDATE=1`
 
 ## Dùng với Claude (MCP)
 
-Vulcan Instruct, Plastic, Studio và Gear có MCP server chạy thẳng từ bản đã cài. Thêm vào
+Vulcan Instruct, Plastic, Studio, Gear và Promap (từ 0.4.0, `vulcan-promap-cli.exe`) có MCP server chạy thẳng từ bản đã cài. Thêm vào
 `claude_desktop_config.json` (đổi đường dẫn theo nơi cài, mặc định `%LOCALAPPDATA%\Programs\<tên phần mềm>`):
 
 ```json
