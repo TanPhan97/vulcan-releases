@@ -24,14 +24,6 @@
                                          "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua project (doi duoc thu muc backup trong Cai dat, File \u003e Restore from backup); doc STEP o tien trinh rieng: khong treo cua so, huy duoc giua chung; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
                                          "date":  "2026-12-24"
                                      },
-                 "vulcan-cad":  {
-                                    "version":  "0.22.3",
-                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.22.3/VulcanCad-Setup-0.22.3.exe",
-                                    "sha256":  "e8a10982936c38c1779c6db81279541893c088ad0ea1b806e7e990d6a81e5683",
-                                    "size":  45507712,
-                                    "notes":  "Ban phat hanh dau tien: CAD 2D/3D kieu AutoCAD, doc/ghi DWG va DXF, chi tiet tieu chuan, khung ten. Phat trien tu CADCraft (MIT/Apache-2.0). Ban nay chua tu cap nhat.",
-                                    "date":  "2026-12-24"
-                                },
                  "vulcan-plastic":  {
                                         "version":  "0.2.1",
                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.2.1/VulcanPlastic-Setup-0.2.1.exe",
@@ -63,6 +55,14 @@
                                        "size":  108393547,
                                        "notes":  "Them MCP server cho Claude va cac tro ly AI: tao cau truc san pham tu danh sach, STEP hoac SolidWorks, tim va sua cay BOM, xuat BOM XLSX/PDF va STEP ngay tu cua so chat. Chay bang vulcan-promap-cli.exe mcp, xem README. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
                                        "date":  "2026-12-27"
-                                   }
+                                   },
+                 "vulcan-cad":  {
+                                    "version":  "0.23.0",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.23.0/VulcanCad-Setup-0.23.0.exe",
+                                    "sha256":  "ba59cd577579c03c414c5249dc3dcd4630e3be073dd22321cac8974bce3077d7",
+                                    "size":  45525369,
+                                    "notes":  "Mo app khong con tu tao san ban ve: dung o trang Bat dau. Lenh New hoi bat dau tu ban ve trong hay tu mot template (.dwt/.dwg/.dxf) trong thu muc template. Dat thu muc template trong Tuy chon \u003e Mo va luu, mac dinh C:\\VULCAN CAD TEMPLATES. QNEW van mo ngay template mac dinh. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
+                                    "date":  "2026-12-29"
+                                }
              }
 }
