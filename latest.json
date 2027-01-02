@@ -64,14 +64,6 @@
                                     "notes":  "Ban phat hanh cong khai dau tien. Lap trinh phay, tien, cat day: nhap CAD hoac ve, mo phong theo chuong trinh NC, xuat NC va phieu ga. LUU Y: post chua chay thu tren may that, che do cat la gia tri khoi dau; kiem tra chuong trinh va chay thu tren phoi truoc khi gia cong.",
                                     "date":  "2027-01-02"
                                 },
-                 "vulcan-promap":  {
-                                       "version":  "0.5.0",
-                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.5.0/VulcanPromap-Setup-0.5.0.exe",
-                                       "sha256":  "0fb42b5995356e5dcba1236d350491702a2e8d452757d320ca6deb9871a7b138",
-                                       "size":  108389792,
-                                       "notes":  "Phan mem tu kiem tra ban moi khi mo, tai ve va hoi co cai khi ban dong phan mem hay khong. Dang dung ban 0.4.1 tro xuong: tai bo cai nay va cai de len mot lan, tu sau se tu cap nhat.",
-                                       "date":  "2027-01-02"
-                                   },
                  "vulcan-cad":  {
                                     "version":  "0.24.0",
                                     "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.24.0/VulcanCad-Setup-0.24.0.exe",
@@ -95,6 +87,14 @@
                                          "size":  24156108,
                                          "notes":  "Ban dau tien. Mo, cai, cap nhat va go 11 phan mem Vulcan trong mot cua so; chi ra chuong trinh dang chan cap nhat, ke ca MCP server cua Claude; mo huong dan su dung PDF cua tung phan mem.",
                                          "date":  "2027-01-02"
-                                     }
+                                     },
+                 "vulcan-promap":  {
+                                       "version":  "0.5.1",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.5.1/VulcanPromap-Setup-0.5.1.exe",
+                                       "sha256":  "259fd9630148b2331767b99c0668853644874123379621e8d47d24c584cdb1d7",
+                                       "size":  108476453,
+                                       "notes":  "Logo moi rieng cho Vulcan Promap, khong con trung voi Vulcan Instruct. Chuc nang khong doi.",
+                                       "date":  "2027-01-02"
+                                   }
              }
 }
