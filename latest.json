@@ -8,14 +8,6 @@
                                         "notes":  "Sap xep tu dong: khung nhom di theo cac khoi cua no, khoi ngoai nhom khong lot vao khung. Dan (Ctrl+V) luon dung duoc. Nhap Mermaid doc dung subgraph chi ghi ma khoi.",
                                         "date":  "2027-01-02"
                                     },
-                 "vulcan-promap":  {
-                                       "version":  "0.4.1",
-                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.4.1/VulcanPromap-Setup-0.4.1.exe",
-                                       "sha256":  "28784089969fd0dddd784131521f7d5a0213fc4f7de9a27d7f3219748083dc83",
-                                       "size":  108401852,
-                                       "notes":  "BOM PDF hien dung chu tieng Viet co dau. Them nhieu node lien tiep nam cung cap. Ghep STEP theo ca o Part No. Thay duoc placeholder bang component that. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
-                                       "date":  "2027-01-02"
-                                   },
                  "vulcan-gear":  {
                                      "version":  "0.9.1",
                                      "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/gear-v0.9.1/VulcanGear-Setup-0.9.1.exe",
@@ -79,6 +71,14 @@
                                     "size":  152430989,
                                     "notes":  "Ban phat hanh cong khai dau tien. Lap trinh phay, tien, cat day: nhap CAD hoac ve, mo phong theo chuong trinh NC, xuat NC va phieu ga. LUU Y: post chua chay thu tren may that, che do cat la gia tri khoi dau; kiem tra chuong trinh va chay thu tren phoi truoc khi gia cong.",
                                     "date":  "2027-01-02"
-                                }
+                                },
+                 "vulcan-promap":  {
+                                       "version":  "0.5.0",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.5.0/VulcanPromap-Setup-0.5.0.exe",
+                                       "sha256":  "0fb42b5995356e5dcba1236d350491702a2e8d452757d320ca6deb9871a7b138",
+                                       "size":  108389792,
+                                       "notes":  "Phan mem tu kiem tra ban moi khi mo, tai ve va hoi co cai khi ban dong phan mem hay khong. Dang dung ban 0.4.1 tro xuong: tai bo cai nay va cai de len mot lan, tu sau se tu cap nhat.",
+                                       "date":  "2027-01-02"
+                                   }
              }
 }
