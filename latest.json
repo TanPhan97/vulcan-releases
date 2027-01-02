@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-instruct":  {
-                                         "version":  "0.3.0",
-                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.3.0/VulcanInstruct-Setup-0.3.0.exe",
-                                         "sha256":  "feed12ba7c16ded60ce73417baa9bd6d3937595d729be48fcf1dd4d3ae55b0b3",
-                                         "size":  110183162,
-                                         "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua project (doi duoc thu muc backup trong Cai dat, File \u003e Restore from backup); doc STEP o tien trinh rieng: khong treo cua so, huy duoc giua chung; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
-                                         "date":  "2026-12-24"
-                                     },
                  "vulcan-plastic":  {
                                         "version":  "0.2.1",
                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/plastic-v0.2.1/VulcanPlastic-Setup-0.2.1.exe",
@@ -63,6 +55,14 @@
                                        "size":  183870248,
                                        "notes":  "Hoan tac lay lai duoc mo hinh da xoa va thong so den, decal, moi truong. Luu anh luu duoc ca video MP4/GIF. Nen don sac ra dung mau da chon voi moi kieu quan ly mau.",
                                        "date":  "2027-01-02"
-                                   }
+                                   },
+                 "vulcan-instruct":  {
+                                         "version":  "0.3.1",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.3.1/VulcanInstruct-Setup-0.3.1.exe",
+                                         "sha256":  "f22e89197f347b3e71bb130c9f9d9f967e625f5ee8aa344da7edd40337efa9a5",
+                                         "size":  110194160,
+                                         "notes":  "Bam ten file vua xuat thi file mo ngay bang phan mem mac dinh. Caption nhieu dong trong PDF/PPTX khong con bi anh che. Danh sach project hien dung gio dia phuong.",
+                                         "date":  "2027-01-02"
+                                     }
              }
 }
