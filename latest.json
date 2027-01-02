@@ -80,14 +80,6 @@
                                        "notes":  "Ban phat hanh cong khai dau tien. Do chi tiet co khi tu anh, video, STL, kem bang chung tung so do. Phat trien tu Argoptes cua qbaolai (github.com/qbaolai/Argoptes), giay phep GPL-3.0-only; ma nguon cua ban nay: VulcanVision-Source-0.1.2.zip. Kich thuoc quan trong can do lai bang tay. Ban nay chua tu cap nhat.",
                                        "date":  "2027-01-02"
                                    },
-                 "vulcan-launcher":  {
-                                         "version":  "0.1.0",
-                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/launcher-v0.1.0/VulcanLauncher-Setup-0.1.0.exe",
-                                         "sha256":  "192e93d17ad4fe18146cebe2e478de8c94b5cde2e7bfa911d8b109c8ebf5e3a9",
-                                         "size":  24156108,
-                                         "notes":  "Ban dau tien. Mo, cai, cap nhat va go 11 phan mem Vulcan trong mot cua so; chi ra chuong trinh dang chan cap nhat, ke ca MCP server cua Claude; mo huong dan su dung PDF cua tung phan mem.",
-                                         "date":  "2027-01-02"
-                                     },
                  "vulcan-promap":  {
                                        "version":  "0.5.1",
                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.5.1/VulcanPromap-Setup-0.5.1.exe",
@@ -95,6 +87,14 @@
                                        "size":  108476453,
                                        "notes":  "Logo moi rieng cho Vulcan Promap, khong con trung voi Vulcan Instruct. Chuc nang khong doi.",
                                        "date":  "2027-01-02"
-                                   }
+                                   },
+                 "vulcan-launcher":  {
+                                         "version":  "0.2.0",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/launcher-v0.2.0/VulcanLauncher-Setup-0.2.0.exe",
+                                         "sha256":  "2b8ecc392e5a3b20a20229d945cf345f5a24d7519a020307ab0da84f79a69664",
+                                         "size":  29970388,
+                                         "notes":  "Giao dien moi dang the, o tim kiem chung va thong bao. Tab Huong dan: doc huong dan cua moi phan mem khong can mang, 33 bai thuc hanh co danh dau da hoc. Tab Demo: quy trinh R\u0026D co khi, buoc nao dung phan mem nao.",
+                                         "date":  "2027-01-02"
+                                     }
              }
 }
