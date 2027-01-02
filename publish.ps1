@@ -3,10 +3,10 @@
 #
 # Before: bump the version in the app (pyproject.toml + __init__.py; Cad: Cargo.toml + Cargo.lock), commit and push it.
 # Installed copies read latest.json at start, download the new installer (sha256 checked)
-# and offer to install it when the app closes (<package>/updater.py in each app, Cad: crates/ui-egui/src/vulcan_update.rs; PDM has none yet).
+# and offer to install it when the app closes (<package>/updater.py in each app, Cad: crates/ui-egui/src/vulcan_update.rs; PDM and Vision have none yet).
 # Needs: gh (logged in), git, the app's build tools (uv / .venv; Cad: Rust), Inno Setup 6.
 param(
-    [Parameter(Mandatory = $true)][ValidateSet("fea", "instruct", "plastic", "studio", "diagram", "promap", "cad", "gear", "cam", "pdm")][string]$App,
+    [Parameter(Mandatory = $true)][ValidateSet("fea", "instruct", "plastic", "studio", "diagram", "promap", "cad", "gear", "cam", "pdm", "vision")][string]$App,
     [string]$Notes = "",
     [switch]$SkipBuild,
     [switch]$AllowDirty
@@ -44,6 +44,10 @@ $apps = @{
     pdm      = @{ id = "vulcan-pdm";       name = "Vulcan PDM";       dir = "Vulcan-PDM";      prefix = "VulcanPDM"
                   build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }
                   ver = { uv run python -c "import vulcan_pdm; print(vulcan_pdm.__version__)" } }
+    # GPL-3.0: the source of the released version is attached to the release
+    vision   = @{ id = "vulcan-vision";    name = "Vulcan Vision";    dir = "Vulcan-Vision";   prefix = "VulcanVision"; source = $true
+                  build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }
+                  ver = { [regex]::Match((Get-Content src\locations.py -Raw), '(?m)^VERSION\s*=\s*"([^"]+)"').Groups[1].Value } }
     # source tags of Cad start with "vulcan-": plain v* tags belong to its upstream (CADCraft)
     cad      = @{ id = "vulcan-cad";      name = "Vulcan Cad";      dir = "Vulcan-Cad";      prefix = "VulcanCad"; tag = "vulcan-v"
                   build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\windows\vulcan-installer.ps1 }
@@ -84,13 +88,20 @@ try {
     $item = Get-Item $setup
     $sha = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLower()
     Write-Host ("[publish] {0} ({1:N0} MB) sha256 {2}" -f $item.Name, ($item.Length / 1MB), $sha)
+    $assets = @($setup)
+    if ($a.source) {
+        $zip = Join-Path $src "dist\$($a.prefix)-Source-$version.zip"
+        git archive --format=zip "--prefix=$($a.prefix)-$version/" -o $zip HEAD
+        if ($LASTEXITCODE -ne 0) { throw "git archive failed" }
+        $assets += $zip
+    }
 } finally {
     Pop-Location
 }
 
 # 1. GitHub release with the installer
 $notesText = if ($Notes) { $Notes } else { "$($a.name) $version" }
-gh release create $tag $setup --repo $releasesRepo --title "$($a.name) $version" --notes $notesText
+gh release create $tag @assets --repo $releasesRepo --title "$($a.name) $version" --notes $notesText
 if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }
 $url = "https://github.com/$releasesRepo/releases/download/$tag/$($item.Name)"
 

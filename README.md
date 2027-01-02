@@ -15,6 +15,7 @@ Trang phát hành các phần mềm nội bộ của bộ phận R&D Vulcan Augm
 | **Vulcan Gear** | Thiết kế bánh răng, puli đai răng, đĩa xích, then hoa: xem 3D, kiểm bền, bản vẽ, thuyết minh Word, dựng part/assembly trong SOLIDWORKS | WebView2; SOLIDWORKS 2026 trở lên nếu muốn dựng mô hình hoặc xuất DWG/STEP |
 | **Vulcan CAM** | Lập trình gia công phay, tiện, cắt dây: nhập CAD hoặc vẽ, mô phỏng theo chương trình NC, xuất NC và phiếu gá. Post **chưa chạy thử trên máy thật**: kiểm tra chương trình trước khi cắt | WebView2 |
 | **Vulcan PDM** | Quản lý version và revision file SOLIDWORKS: vault trên máy, check-out/check-in, upload lên Google Drive | WebView2; Google Drive for desktop nếu muốn upload; SOLIDWORKS nếu muốn xuất PDF/STEP, đổi tên, nhân bản |
+| **Vulcan Vision** | Đo chi tiết cơ khí từ ảnh, video, STL kèm bằng chứng từng số đo ([ghi công và giấy phép](#vulcan-vision)) | — |
 
 Yêu cầu chung: Windows 10/11 64-bit. WebView2 có sẵn trên Windows 11 (Windows 10 tải
 [tại đây](https://developer.microsoft.com/microsoft-edge/webview2/) nếu bộ cài báo thiếu).
@@ -35,7 +36,7 @@ kiểm tra toàn vẹn (sha256) rồi hỏi **"Cài bản mới khi bạn đóng
 
 **Vulcan Cad** hỏi ngay khi tải xong: bấm **Restart to Update** thì phần mềm đóng (có hỏi lưu bản vẽ), cài bản mới rồi tự mở lại.
 
-Bản cũ hơn **Vulcan Promap** 0.5.0 và **Vulcan Cad** 0.24.0, và mọi bản **Vulcan PDM**, chưa tự cập nhật: đóng phần mềm,
+Bản cũ hơn **Vulcan Promap** 0.5.0 và **Vulcan Cad** 0.24.0, và mọi bản **Vulcan PDM**, **Vulcan Vision**, chưa tự cập nhật: đóng phần mềm,
 tải bộ cài mới rồi cài đè lên.
 
 Tắt kiểm tra cập nhật: đặt biến môi trường `VULCAN_NO_UPDATE=1`.
@@ -61,6 +62,12 @@ Vulcan Instruct, Plastic, Studio, Gear và Promap (từ 0.4.0, `vulcan-promap-cl
 Vulcan Cad phát triển từ [CADCraft](https://github.com/storytold/cadcraft) (giấy phép MIT hoặc Apache-2.0). Giấy phép và
 phần ghi công đi kèm trong thư mục cài đặt: `LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE`, `ATTRIBUTION.md`, `licenses\`.
 
+## Vulcan Vision
+
+Vulcan Vision phát triển từ [Argoptes](https://github.com/qbaolai/Argoptes) của qbaolai và dùng giấy phép **GPL-3.0-only**. Mã nguồn:
+file `VulcanVision-Source-<phiên bản>.zip` cạnh bộ cài trong từng bản phát hành, và
+[TanPhan97/Vulcan-Vision](https://github.com/TanPhan97/Vulcan-Vision). Giấy phép đi kèm trong thư mục cài đặt: `LICENSE`, `notices\`.
+
 ## Dành cho người phát hành
 
 `latest.json` là danh sách bản mới nhất mà phần mềm đã cài đọc khi khởi động. Không sửa tay. Phát hành
@@ -72,4 +79,4 @@ bằng script (cần `gh` đã đăng nhập, Inno Setup 6, môi trường build
 powershell -ExecutionPolicy Bypass -File publish.ps1 -App studio -Notes "Thêm vật liệu mới, sửa lỗi render"
 ```
 
-`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`, `cam`, `pdm`. `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
+`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`, `cam`, `pdm`, `vision` (tự đính kèm mã nguồn). `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
