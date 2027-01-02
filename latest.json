@@ -71,6 +71,14 @@
                                     "size":  28235864,
                                     "notes":  "Ban phat hanh cong khai dau tien. Quan ly version va revision file SOLIDWORKS: vault tren may, check-out/check-in, lich su va khoi phuc, where used, BOM, dong goi, upload len Google Drive bang nut bam. Ban nay chua tu cap nhat: co ban moi thi tai bo cai va cai de len.",
                                     "date":  "2027-01-02"
+                                },
+                 "vulcan-cam":  {
+                                    "version":  "0.1.1",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cam-v0.1.1/VulcanCAM-Setup-0.1.1.exe",
+                                    "sha256":  "80928ceed251e569a2894559b6341ef1c8156916003f0471038aab5c2faab9e5",
+                                    "size":  152430989,
+                                    "notes":  "Ban phat hanh cong khai dau tien. Lap trinh phay, tien, cat day: nhap CAD hoac ve, mo phong theo chuong trinh NC, xuat NC va phieu ga. LUU Y: post chua chay thu tren may that, che do cat la gia tri khoi dau; kiem tra chuong trinh va chay thu tren phoi truoc khi gia cong.",
+                                    "date":  "2027-01-02"
                                 }
              }
 }
