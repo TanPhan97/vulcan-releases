@@ -6,7 +6,7 @@
 # and offer to install it when the app closes (<package>/updater.py in each app, Cad: crates/ui-egui/src/vulcan_update.rs; PDM and Vision have none yet).
 # Needs: gh (logged in), git, the app's build tools (uv / .venv; Cad: Rust), Inno Setup 6.
 param(
-    [Parameter(Mandatory = $true)][ValidateSet("fea", "instruct", "plastic", "studio", "diagram", "promap", "cad", "gear", "cam", "pdm", "vision")][string]$App,
+    [Parameter(Mandatory = $true)][ValidateSet("fea", "instruct", "plastic", "studio", "diagram", "promap", "cad", "gear", "cam", "pdm", "vision", "launcher")][string]$App,
     [string]$Notes = "",
     [switch]$SkipBuild,
     [switch]$AllowDirty
@@ -44,6 +44,9 @@ $apps = @{
     pdm      = @{ id = "vulcan-pdm";       name = "Vulcan PDM";       dir = "Vulcan-PDM";      prefix = "VulcanPDM"
                   build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }
                   ver = { uv run python -c "import vulcan_pdm; print(vulcan_pdm.__version__)" } }
+    launcher = @{ id = "vulcan-launcher";  name = "Vulcan Launcher";  dir = "Vulcan-Launcher"; prefix = "VulcanLauncher"
+                  build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }
+                  ver = { uv run python -c "import vulcan_launcher; print(vulcan_launcher.__version__)" } }
     # GPL-3.0: the source of the released version is attached to the release
     vision   = @{ id = "vulcan-vision";    name = "Vulcan Vision";    dir = "Vulcan-Vision";   prefix = "VulcanVision"; source = $true
                   build = { powershell -NoProfile -ExecutionPolicy Bypass -File packaging\build_exe.ps1 }

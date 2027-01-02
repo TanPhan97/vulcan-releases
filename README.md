@@ -5,6 +5,7 @@ Trang phát hành các phần mềm nội bộ của bộ phận R&D Vulcan Augm
 
 | Phần mềm | Dùng để | Cần thêm |
 |---|---|---|
+| **Vulcan Launcher** | Mở, cài, cập nhật và gỡ các phần mềm dưới đây trong một cửa sổ. **Nên cài đầu tiên** | WebView2 |
 | **Vulcan FEA** | Phân tích FEA tuyến tính (tĩnh, dao động riêng, mất ổn định, nhiệt), cụm lắp ráp, báo cáo PDF | — |
 | **Vulcan Instruct** | Soạn Manufacturing Working Instruction từ STEP, xuất PDF/PPTX | WebView2 |
 | **Vulcan Plastic** | Rà soát DFM chi tiết nhựa (độ dày thành, góc thoát khuôn, undercut, so sánh revision) | — |
@@ -36,8 +37,8 @@ kiểm tra toàn vẹn (sha256) rồi hỏi **"Cài bản mới khi bạn đóng
 
 **Vulcan Cad** hỏi ngay khi tải xong: bấm **Restart to Update** thì phần mềm đóng (có hỏi lưu bản vẽ), cài bản mới rồi tự mở lại.
 
-Bản cũ hơn **Vulcan Promap** 0.5.0 và **Vulcan Cad** 0.24.0, và mọi bản **Vulcan PDM**, **Vulcan Vision**, chưa tự cập nhật: đóng phần mềm,
-tải bộ cài mới rồi cài đè lên.
+Bản cũ hơn **Vulcan Promap** 0.5.0 và **Vulcan Cad** 0.24.0, và mọi bản **Vulcan PDM**, **Vulcan Vision**, chưa tự cập nhật: dùng **Vulcan Launcher**,
+hoặc đóng phần mềm, tải bộ cài mới rồi cài đè lên.
 
 Tắt kiểm tra cập nhật: đặt biến môi trường `VULCAN_NO_UPDATE=1`.
 
@@ -79,4 +80,4 @@ bằng script (cần `gh` đã đăng nhập, Inno Setup 6, môi trường build
 powershell -ExecutionPolicy Bypass -File publish.ps1 -App studio -Notes "Thêm vật liệu mới, sửa lỗi render"
 ```
 
-`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`, `cam`, `pdm`, `vision` (tự đính kèm mã nguồn). `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
+`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`, `cam`, `pdm`, `launcher`, `vision` (tự đính kèm mã nguồn). `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
