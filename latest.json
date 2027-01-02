@@ -16,14 +16,6 @@
                                      "notes":  "Hop ban ve ghi dung muc Cach ve rang; thong bao loi ghi file co tieng Viet.",
                                      "date":  "2027-01-02"
                                  },
-                 "vulcan-cad":  {
-                                    "version":  "0.23.1",
-                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.23.1/VulcanCad-Setup-0.23.1.exe",
-                                    "sha256":  "d8b698fd92fab06eab54fbee99e64adae3c6713bcff3a25c474669c7bc8808f2",
-                                    "size":  45488028,
-                                    "notes":  "Ban ve tren khung cong ty xuat PDF, anh va in dung ti le ghi trong khung ten khi khong bat Fit to paper. Sua mot so chu tieng Viet trong giao dien. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
-                                    "date":  "2027-01-02"
-                                },
                  "vulcan-studio":  {
                                        "version":  "0.2.1",
                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.2.1/VulcanStudio-Setup-0.2.1.exe",
@@ -79,6 +71,14 @@
                                        "size":  108389792,
                                        "notes":  "Phan mem tu kiem tra ban moi khi mo, tai ve va hoi co cai khi ban dong phan mem hay khong. Dang dung ban 0.4.1 tro xuong: tai bo cai nay va cai de len mot lan, tu sau se tu cap nhat.",
                                        "date":  "2027-01-02"
-                                   }
+                                   },
+                 "vulcan-cad":  {
+                                    "version":  "0.24.0",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.24.0/VulcanCad-Setup-0.24.0.exe",
+                                    "sha256":  "64047b319508ad204c2b1d9f2fd758102957d257332d4eb86e70a8665db5a1dc",
+                                    "size":  45332782,
+                                    "notes":  "Phan mem tu kiem tra ban moi khi mo, tai ve roi hoi ban: bam Restart to Update thi phan mem hoi luu ban ve, dong lai, cai ban moi va tu mo len. Dang dung ban 0.23.1 tro xuong: tai bo cai nay va cai de len mot lan, tu sau se tu cap nhat.",
+                                    "date":  "2027-01-02"
+                                }
              }
 }
