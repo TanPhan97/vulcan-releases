@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-diagram":  {
-                                        "version":  "1.1.0",
-                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/diagram-v1.1.0/VulcanDiagram-Setup-1.1.0.exe",
-                                        "sha256":  "8deaa2c34b422e3d332936014f782e3951e1524f128a8123b9c8889d4ffa3d6b",
-                                        "size":  27535381,
-                                        "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vdi (doi duoc thu muc backup trong Cai dat); hoi truoc khi dong neu chua luu; tu nap lai trang khi WebView2 loi; bo sung ban dich, sua bo cuc.",
-                                        "date":  "2026-12-24"
-                                    },
                  "vulcan-studio":  {
                                        "version":  "0.2.0",
                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.2.0/VulcanStudio-Setup-0.2.0.exe",
@@ -63,6 +55,14 @@
                                     "size":  45525369,
                                     "notes":  "Mo app khong con tu tao san ban ve: dung o trang Bat dau. Lenh New hoi bat dau tu ban ve trong hay tu mot template (.dwt/.dwg/.dxf) trong thu muc template. Dat thu muc template trong Tuy chon \u003e Mo va luu, mac dinh C:\\VULCAN CAD TEMPLATES. QNEW van mo ngay template mac dinh. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
                                     "date":  "2026-12-29"
-                                }
+                                },
+                 "vulcan-diagram":  {
+                                        "version":  "1.1.1",
+                                        "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/diagram-v1.1.1/VulcanDiagram-Setup-1.1.1.exe",
+                                        "sha256":  "e458c651f1b48e3b14821a6b081187ad4d11bd00dc1766ac6c31cb07e8d0211a",
+                                        "size":  27535274,
+                                        "notes":  "Sap xep tu dong: khung nhom di theo cac khoi cua no, khoi ngoai nhom khong lot vao khung. Dan (Ctrl+V) luon dung duoc. Nhap Mermaid doc dung subgraph chi ghi ma khoi.",
+                                        "date":  "2027-01-02"
+                                    }
              }
 }
