@@ -89,11 +89,11 @@
                                        "date":  "2027-01-02"
                                    },
                  "vulcan-launcher":  {
-                                         "version":  "0.2.0",
-                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/launcher-v0.2.0/VulcanLauncher-Setup-0.2.0.exe",
-                                         "sha256":  "2b8ecc392e5a3b20a20229d945cf345f5a24d7519a020307ab0da84f79a69664",
-                                         "size":  29970388,
-                                         "notes":  "Giao dien moi dang the, o tim kiem chung va thong bao. Tab Huong dan: doc huong dan cua moi phan mem khong can mang, 33 bai thuc hanh co danh dau da hoc. Tab Demo: quy trinh R\u0026D co khi, buoc nao dung phan mem nao.",
+                                         "version":  "0.2.1",
+                                         "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/launcher-v0.2.1/VulcanLauncher-Setup-0.2.1.exe",
+                                         "sha256":  "e5a74aa87170a8eb12b871d160554f743a014c27368b2975bcf4b71b601202f0",
+                                         "size":  29975167,
+                                         "notes":  "Tab Ma nguon: commit chi sua tai lieu khong con tinh la viec con lai.",
                                          "date":  "2027-01-02"
                                      }
              }
