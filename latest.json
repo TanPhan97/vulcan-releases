@@ -1,13 +1,5 @@
 {
     "apps":  {
-                 "vulcan-studio":  {
-                                       "version":  "0.2.0",
-                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.2.0/VulcanStudio-Setup-0.2.0.exe",
-                                       "sha256":  "f62347af76b71ecd45e01a3ee1ff38b7adfe051a02f952092c60c6784727af1c",
-                                       "size":  183869415,
-                                       "notes":  "Tu dong luu ban khoi phuc phan chua luu + giu cac phien ban cu cua file .vst (doi duoc thu muc backup trong Settings, File \u003e Restore from backup); doc STEP o tien trinh rieng nen khong treo cua so; hoi truoc khi dong neu chua luu; khung 3D tu phuc hoi khi driver do hoa reset; chan trang web la goi vao app.",
-                                       "date":  "2026-12-24"
-                                   },
                  "vulcan-instruct":  {
                                          "version":  "0.3.0",
                                          "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/instruct-v0.3.0/VulcanInstruct-Setup-0.3.0.exe",
@@ -63,6 +55,14 @@
                                     "size":  45488028,
                                     "notes":  "Ban ve tren khung cong ty xuat PDF, anh va in dung ti le ghi trong khung ten khi khong bat Fit to paper. Sua mot so chu tieng Viet trong giao dien. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
                                     "date":  "2027-01-02"
-                                }
+                                },
+                 "vulcan-studio":  {
+                                       "version":  "0.2.1",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/studio-v0.2.1/VulcanStudio-Setup-0.2.1.exe",
+                                       "sha256":  "5d3271be4daa0788bcfb50e7090700b3b0a56e7708615dab5ffaafa0243e27bc",
+                                       "size":  183870248,
+                                       "notes":  "Hoan tac lay lai duoc mo hinh da xoa va thong so den, decal, moi truong. Luu anh luu duoc ca video MP4/GIF. Nen don sac ra dung mau da chon voi moi kieu quan ly mau.",
+                                       "date":  "2027-01-02"
+                                   }
              }
 }
