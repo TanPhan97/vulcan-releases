@@ -40,14 +40,6 @@
                                      "notes":  "Ban phat hanh dau tien: thiet ke banh rang tru, vanh rang, thanh rang, hanh tinh, truc vit, banh rang con, puli dai rang, dia xich, then hoa; xem 3D, kiem ben, ban ve DXF/DWG, bang thong so, thuyet minh Word, so tay thiet ke; dung part va assembly trong SOLIDWORKS 2026 tro len; xuat video MP4/GIF; kiem tra banh da gia cong tu so do. Ket qua kiem ben can nguoi co chuyen mon kiem lai truoc khi che tao chi tiet chiu luc.",
                                      "date":  "2026-12-27"
                                  },
-                 "vulcan-promap":  {
-                                       "version":  "0.4.0",
-                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.4.0/VulcanPromap-Setup-0.4.0.exe",
-                                       "sha256":  "156f4c4aaaf76672fe7f2f2f78ead4afd0f58f6f1a1982bc656e3631b956b589",
-                                       "size":  108393547,
-                                       "notes":  "Them MCP server cho Claude va cac tro ly AI: tao cau truc san pham tu danh sach, STEP hoac SolidWorks, tim va sua cay BOM, xuat BOM XLSX/PDF va STEP ngay tu cua so chat. Chay bang vulcan-promap-cli.exe mcp, xem README. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
-                                       "date":  "2026-12-27"
-                                   },
                  "vulcan-cad":  {
                                     "version":  "0.23.0",
                                     "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/cad-v0.23.0/VulcanCad-Setup-0.23.0.exe",
@@ -63,6 +55,14 @@
                                         "size":  27535274,
                                         "notes":  "Sap xep tu dong: khung nhom di theo cac khoi cua no, khoi ngoai nhom khong lot vao khung. Dan (Ctrl+V) luon dung duoc. Nhap Mermaid doc dung subgraph chi ghi ma khoi.",
                                         "date":  "2027-01-02"
-                                    }
+                                    },
+                 "vulcan-promap":  {
+                                       "version":  "0.4.1",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/promap-v0.4.1/VulcanPromap-Setup-0.4.1.exe",
+                                       "sha256":  "28784089969fd0dddd784131521f7d5a0213fc4f7de9a27d7f3219748083dc83",
+                                       "size":  108401852,
+                                       "notes":  "BOM PDF hien dung chu tieng Viet co dau. Them nhieu node lien tiep nam cung cap. Ghep STEP theo ca o Part No. Thay duoc placeholder bang component that. Ban nay chua tu cap nhat: tai bo cai va cai de len ban cu.",
+                                       "date":  "2027-01-02"
+                                   }
              }
 }
