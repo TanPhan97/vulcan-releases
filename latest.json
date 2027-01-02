@@ -63,6 +63,14 @@
                                     "size":  235034705,
                                     "notes":  "Khi sua mo hinh, tai, rang buoc, vat lieu, bulong va cho chia luoi min tu di theo dung mat; mat bi mat hoac dang ngo duoc bao ten de kiem tra lai. Chay mat on dinh xong hien ngay mode 1. Nen cap nhat: ban cu co the de tai nhay sang mat khac ma khong bao.",
                                     "date":  "2027-01-02"
+                                },
+                 "vulcan-pdm":  {
+                                    "version":  "0.5.0",
+                                    "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/pdm-v0.5.0/VulcanPDM-Setup-0.5.0.exe",
+                                    "sha256":  "32f06dc6e8f2fced7d42022ed86873ccadb05258603c8d8e2e25399a8483eb7f",
+                                    "size":  28235864,
+                                    "notes":  "Ban phat hanh cong khai dau tien. Quan ly version va revision file SOLIDWORKS: vault tren may, check-out/check-in, lich su va khoi phuc, where used, BOM, dong goi, upload len Google Drive bang nut bam. Ban nay chua tu cap nhat: co ban moi thi tai bo cai va cai de len.",
+                                    "date":  "2027-01-02"
                                 }
              }
 }
