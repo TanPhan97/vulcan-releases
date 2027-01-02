@@ -13,6 +13,8 @@ Trang phát hành các phần mềm nội bộ của bộ phận R&D Vulcan Augm
 | **Vulcan Promap** | Lập cấu trúc sản phẩm / cây BOM từ STEP hoặc SolidWorks, xuất BOM XLSX/PDF và STEP | WebView2 |
 | **Vulcan Cad** | Vẽ CAD 2D/3D kiểu AutoCAD, đọc/ghi DWG và DXF ([ghi công và giấy phép](#vulcan-cad)) | — |
 | **Vulcan Gear** | Thiết kế bánh răng, puli đai răng, đĩa xích, then hoa: xem 3D, kiểm bền, bản vẽ, thuyết minh Word, dựng part/assembly trong SOLIDWORKS | WebView2; SOLIDWORKS 2026 trở lên nếu muốn dựng mô hình hoặc xuất DWG/STEP |
+| **Vulcan CAM** | Lập trình gia công phay, tiện, cắt dây: nhập CAD hoặc vẽ, mô phỏng theo chương trình NC, xuất NC và phiếu gá. Post **chưa chạy thử trên máy thật**: kiểm tra chương trình trước khi cắt | WebView2 |
+| **Vulcan PDM** | Quản lý version và revision file SOLIDWORKS: vault trên máy, check-out/check-in, upload lên Google Drive | WebView2; Google Drive for desktop nếu muốn upload; SOLIDWORKS nếu muốn xuất PDF/STEP, đổi tên, nhân bản |
 
 Yêu cầu chung: Windows 10/11 64-bit. WebView2 có sẵn trên Windows 11 (Windows 10 tải
 [tại đây](https://developer.microsoft.com/microsoft-edge/webview2/) nếu bộ cài báo thiếu).
@@ -31,7 +33,10 @@ Phần mềm tự kiểm tra bản mới mỗi lần mở (cần Internet). Khi 
 kiểm tra toàn vẹn (sha256) rồi hỏi **"Cài bản mới khi bạn đóng phần mềm?"**. Chọn **Yes**: khi bạn
 đóng phần mềm, bộ cài tự chạy và cài đè lên bản cũ. Chọn **No**: lần mở sau sẽ hỏi lại.
 
-**Vulcan Promap** và **Vulcan Cad** chưa tự cập nhật: đóng phần mềm, tải bộ cài mới rồi cài đè lên.
+**Vulcan Cad** hỏi ngay khi tải xong: bấm **Restart to Update** thì phần mềm đóng (có hỏi lưu bản vẽ), cài bản mới rồi tự mở lại.
+
+Bản cũ hơn **Vulcan Promap** 0.5.0 và **Vulcan Cad** 0.24.0, và mọi bản **Vulcan PDM**, chưa tự cập nhật: đóng phần mềm,
+tải bộ cài mới rồi cài đè lên.
 
 Tắt kiểm tra cập nhật: đặt biến môi trường `VULCAN_NO_UPDATE=1`.
 
@@ -67,4 +72,4 @@ bằng script (cần `gh` đã đăng nhập, Inno Setup 6, môi trường build
 powershell -ExecutionPolicy Bypass -File publish.ps1 -App studio -Notes "Thêm vật liệu mới, sửa lỗi render"
 ```
 
-`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`. `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
+`-App`: `fea`, `instruct`, `plastic`, `studio`, `diagram`, `promap`, `cad` (cần Rust), `gear`, `cam`, `pdm`. `-SkipBuild` dùng bộ cài đã build sẵn trong `dist\`.
