@@ -79,6 +79,14 @@
                                     "size":  45332782,
                                     "notes":  "Phan mem tu kiem tra ban moi khi mo, tai ve roi hoi ban: bam Restart to Update thi phan mem hoi luu ban ve, dong lai, cai ban moi va tu mo len. Dang dung ban 0.23.1 tro xuong: tai bo cai nay va cai de len mot lan, tu sau se tu cap nhat.",
                                     "date":  "2027-01-02"
-                                }
+                                },
+                 "vulcan-vision":  {
+                                       "version":  "0.1.2",
+                                       "url":  "https://github.com/TanPhan97/vulcan-releases/releases/download/vision-v0.1.2/VulcanVision-Setup-0.1.2.exe",
+                                       "sha256":  "64505e1eda20abb762ec51347774dc6e39c2eef89dc693fe2383a54adc44f38c",
+                                       "size":  77699140,
+                                       "notes":  "Ban phat hanh cong khai dau tien. Do chi tiet co khi tu anh, video, STL, kem bang chung tung so do. Phat trien tu Argoptes cua qbaolai (github.com/qbaolai/Argoptes), giay phep GPL-3.0-only; ma nguon cua ban nay: VulcanVision-Source-0.1.2.zip. Kich thuoc quan trong can do lai bang tay. Ban nay chua tu cap nhat.",
+                                       "date":  "2027-01-02"
+                                   }
              }
 }
